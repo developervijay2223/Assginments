@@ -13,3 +13,19 @@ def main():
 
 if __name__ == "__main__":
     main()
+
+####################################
+
+def square(No1):
+    result = 0
+    result = No1 * No1
+    return result
+
+
+def main():
+    No1 = int(input("Enter First Number:"))
+    ans = square(No1)
+    print(ans)
+
+if __name__ == "__main__":
+    main()
