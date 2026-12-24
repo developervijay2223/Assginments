@@ -1,9 +1,11 @@
 #Q2 -Write a program which contains one function chkGreater() that accepts two numbers and print the greater number. 
+# Input: 10 20
+# Output: 20 is greater
 def chkGreater(No1,No2):
     if (No1>No2):
-        print("The Greater number is:",No1)
+        print(No1,"is greater")
     else:
-        print("The Greater Number is:",No2)
+        print(No2,"is greater")
 
 
 def main():
