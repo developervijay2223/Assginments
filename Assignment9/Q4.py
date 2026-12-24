@@ -9,7 +9,7 @@ def cube(No1):
 def main():
     No1 = int(input("Enter First Number:"))
     ans = cube(No1)
-    print("The qube is:",ans)
+    print("The cube of given number is:",ans)
 
 if __name__ == "__main__":
     main()
